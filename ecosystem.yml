@@ -1,0 +1,7 @@
+apps:
+  - script: ./dist/src/main.js
+    name: "backend"
+    env:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/ubuntu/ga4-credentials.json
+    env_production:
+      GOOGLE_APPLICATION_CREDENTIALS: /home/ubuntu/ga4-credentials.json
